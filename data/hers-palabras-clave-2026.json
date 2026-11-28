@@ -856,9 +856,9 @@
           "campaign": "CE | Search | Canastas Navideñas | Lima",
           "adGroup": "AG2 | Vales de Pavo",
           "status": "Apto",
-          "clicks": 18,
-          "impressions": 137,
-          "cost": 13.28,
+          "clicks": 19,
+          "impressions": 138,
+          "cost": 14.15,
           "conversions": 5
         },
         {
@@ -945,7 +945,7 @@
           "adGroup": "AG2 | Vales de Pavo",
           "status": "Apto",
           "clicks": 3,
-          "impressions": 10,
+          "impressions": 11,
           "cost": 2.41,
           "conversions": 0
         },
@@ -1031,10 +1031,10 @@
           "campaign": "CE | Search | Canastas Navideñas | Lima",
           "adGroup": "AG1 | Canastas Navideñas Empresariales",
           "status": "Apto",
-          "clicks": 850,
-          "impressions": 7957,
-          "cost": 542.57,
-          "conversions": 300.5
+          "clicks": 853,
+          "impressions": 7990,
+          "cost": 545.1,
+          "conversions": 301.5
         },
         {
           "state": "Habilitado",
@@ -1056,7 +1056,7 @@
           "adGroup": "AG1 | Canastas Navideñas Empresariales",
           "status": "Apto",
           "clicks": 32,
-          "impressions": 294,
+          "impressions": 299,
           "cost": 25.36,
           "conversions": 16.5
         },
@@ -1106,7 +1106,7 @@
           "adGroup": "AG1 | Canastas Navideñas Empresariales",
           "status": "Apto",
           "clicks": 149,
-          "impressions": 2378,
+          "impressions": 2387,
           "cost": 100.24,
           "conversions": 51
         },
@@ -1169,7 +1169,7 @@
           "adGroup": "AG1 | Canastas Navideñas Empresariales",
           "status": "Apto",
           "clicks": 6,
-          "impressions": 23,
+          "impressions": 24,
           "cost": 5.46,
           "conversions": 2
         },
@@ -1232,7 +1232,7 @@
           "adGroup": "AG1 | Canastas Navideñas Empresariales",
           "status": "Apto",
           "clicks": 72,
-          "impressions": 774,
+          "impressions": 793,
           "cost": 55.28,
           "conversions": 29
         },
@@ -1254,17 +1254,17 @@
   "drive": {
     "folderId": "1Fc1ahioYK0F41NjJ9hWn-RSANUNbNKM3",
     "discovery": "apps script",
-    "lastSync": "2026-11-28T11:24:30Z",
+    "lastSync": "2026-11-28T18:32:17Z",
     "files": [
       {
         "id": "1igjx9D7i9WkStfBqCT-DF0q9L1jkoNuIRQOPqSWR-O0",
         "name": "Hers KW noviembre 2026",
-        "modifiedTime": "2026-11-28T11:08:51.707Z"
+        "modifiedTime": "2026-11-28T18:08:40.012Z"
       },
       {
         "id": "1x9GC1hAgWypbw0cqg6Sk41RHlWZMtuEL9ef1O5x5FHM",
         "name": "Hers KW octubre 2026",
-        "modifiedTime": "2026-11-28T11:07:34.111Z"
+        "modifiedTime": "2026-11-28T18:07:39.209Z"
       },
       {
         "id": "1L6w3A3DnoVmoL9WwKji52gvg0CkqVBde5zqLYfUHMLw",
