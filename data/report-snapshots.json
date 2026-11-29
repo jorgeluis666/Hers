@@ -1360,30 +1360,30 @@
           {
             "campaign": "CE | Search | Canastas Navideñas | Lima",
             "type": "Búsqueda",
-            "cost": 782.2,
-            "impressions": 12177,
-            "ctr": 0.09789999999999999,
-            "clicks": 1192,
+            "cost": 785.76,
+            "impressions": 12233,
+            "ctr": 0.0978,
+            "clicks": 1196,
             "costPerConversion": 1.84,
-            "conversions": 426,
+            "conversions": 427,
             "status": "Habilitada",
             "dailyBudget": 25.5,
-            "costDelta": -0.023360926945599325,
-            "ctrDelta": -0.14943527367506526,
-            "clicksDelta": 0.0875912408759123,
-            "conversionsDelta": 0.05978058064034619,
+            "costDelta": -0.01891598306925868,
+            "ctrDelta": -0.1503040834057341,
+            "clicksDelta": 0.09124087591240881,
+            "conversionsDelta": 0.062268328482224966,
             "costPerConversionDelta": -0.07537688442211055,
-            "impressionsDelta": 0.2784251968503937
+            "impressionsDelta": 0.2843044619422572
           }
         ],
         "sourceFile": "Hers noviembre 2026",
         "driveFileId": "1mR6RV2WsXxaf4am9WCBvwlB0qGEJo2Mz89HmJSIxr-s",
         "totals": {
-          "cost": 782.2,
-          "impressions": 12177,
-          "clicks": 1192,
-          "conversions": 426,
-          "ctr": 0.09788946374312228,
+          "cost": 785.76,
+          "impressions": 12233,
+          "clicks": 1196,
+          "conversions": 427,
+          "ctr": 0.09776833156216791,
           "costPerConversion": 1.84
         },
         "period": {
@@ -1584,10 +1584,10 @@
             "campaign": "CE | Search | Canastas Navideñas | Lima",
             "adGroup": "AG1 | Canastas Navideñas Empresariales",
             "status": "Apto",
-            "clicks": 860,
-            "impressions": 8036,
-            "cost": 550.85,
-            "conversions": 306.5
+            "clicks": 864,
+            "impressions": 8067,
+            "cost": 554.41,
+            "conversions": 307.5
           },
           {
             "state": "Habilitado",
@@ -1609,7 +1609,7 @@
             "adGroup": "AG1 | Canastas Navideñas Empresariales",
             "status": "Apto",
             "clicks": 32,
-            "impressions": 308,
+            "impressions": 314,
             "cost": 25.36,
             "conversions": 16.5
           },
@@ -1659,7 +1659,7 @@
             "adGroup": "AG1 | Canastas Navideñas Empresariales",
             "status": "Apto",
             "clicks": 151,
-            "impressions": 2398,
+            "impressions": 2399,
             "cost": 101.49,
             "conversions": 52
           },
@@ -1785,7 +1785,7 @@
             "adGroup": "AG1 | Canastas Navideñas Empresariales",
             "status": "Apto",
             "clicks": 73,
-            "impressions": 815,
+            "impressions": 833,
             "cost": 56.12,
             "conversions": 30
           },
@@ -1803,7 +1803,7 @@
           }
         ]
       },
-      "capturedAt": "2026-11-29T11:24:26Z"
+      "capturedAt": "2026-11-29T18:32:07Z"
     }
   ]
 }
