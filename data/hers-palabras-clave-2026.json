@@ -846,7 +846,7 @@
       "driveFileId": "1igjx9D7i9WkStfBqCT-DF0q9L1jkoNuIRQOPqSWR-O0",
       "period": {
         "start": "2026-11-01",
-        "end": "2026-11-28"
+        "end": "2026-11-29"
       },
       "keywords": [
         {
@@ -857,7 +857,7 @@
           "adGroup": "AG2 | Vales de Pavo",
           "status": "Apto",
           "clicks": 19,
-          "impressions": 138,
+          "impressions": 139,
           "cost": 14.15,
           "conversions": 5
         },
@@ -1031,10 +1031,10 @@
           "campaign": "CE | Search | Canastas Navideñas | Lima",
           "adGroup": "AG1 | Canastas Navideñas Empresariales",
           "status": "Apto",
-          "clicks": 856,
-          "impressions": 8008,
-          "cost": 547.68,
-          "conversions": 305.5
+          "clicks": 860,
+          "impressions": 8036,
+          "cost": 550.85,
+          "conversions": 306.5
         },
         {
           "state": "Habilitado",
@@ -1056,7 +1056,7 @@
           "adGroup": "AG1 | Canastas Navideñas Empresariales",
           "status": "Apto",
           "clicks": 32,
-          "impressions": 301,
+          "impressions": 308,
           "cost": 25.36,
           "conversions": 16.5
         },
@@ -1105,10 +1105,10 @@
           "campaign": "CE | Search | Canastas Navideñas | Lima",
           "adGroup": "AG1 | Canastas Navideñas Empresariales",
           "status": "Apto",
-          "clicks": 150,
-          "impressions": 2395,
-          "cost": 100.81,
-          "conversions": 51
+          "clicks": 151,
+          "impressions": 2398,
+          "cost": 101.49,
+          "conversions": 52
         },
         {
           "state": "En pausa",
@@ -1220,7 +1220,7 @@
           "adGroup": "AG1 | Canastas Navideñas Empresariales",
           "status": "Apto",
           "clicks": 5,
-          "impressions": 68,
+          "impressions": 69,
           "cost": 2.2,
           "conversions": 2
         },
@@ -1231,10 +1231,10 @@
           "campaign": "CE | Search | Canastas Navideñas | Lima",
           "adGroup": "AG1 | Canastas Navideñas Empresariales",
           "status": "Apto",
-          "clicks": 72,
-          "impressions": 803,
-          "cost": 55.28,
-          "conversions": 29
+          "clicks": 73,
+          "impressions": 815,
+          "cost": 56.12,
+          "conversions": 30
         },
         {
           "state": "Habilitado",
@@ -1254,17 +1254,17 @@
   "drive": {
     "folderId": "1Fc1ahioYK0F41NjJ9hWn-RSANUNbNKM3",
     "discovery": "apps script",
-    "lastSync": "2026-11-28T23:28:30Z",
+    "lastSync": "2026-11-29T11:24:31Z",
     "files": [
       {
         "id": "1igjx9D7i9WkStfBqCT-DF0q9L1jkoNuIRQOPqSWR-O0",
         "name": "Hers KW noviembre 2026",
-        "modifiedTime": "2026-11-28T23:08:36.037Z"
+        "modifiedTime": "2026-11-29T11:08:41.479Z"
       },
       {
         "id": "1x9GC1hAgWypbw0cqg6Sk41RHlWZMtuEL9ef1O5x5FHM",
         "name": "Hers KW octubre 2026",
-        "modifiedTime": "2026-11-28T23:07:34.372Z"
+        "modifiedTime": "2026-11-29T11:07:40.890Z"
       },
       {
         "id": "1L6w3A3DnoVmoL9WwKji52gvg0CkqVBde5zqLYfUHMLw",
