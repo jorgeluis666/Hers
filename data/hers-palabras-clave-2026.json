@@ -1031,9 +1031,9 @@
           "campaign": "CE | Search | Canastas Navideñas | Lima",
           "adGroup": "AG1 | Canastas Navideñas Empresariales",
           "status": "Apto",
-          "clicks": 864,
-          "impressions": 8067,
-          "cost": 554.41,
+          "clicks": 868,
+          "impressions": 8083,
+          "cost": 557.25,
           "conversions": 307.5
         },
         {
@@ -1055,9 +1055,9 @@
           "campaign": "CE | Search | Canastas Navideñas | Lima",
           "adGroup": "AG1 | Canastas Navideñas Empresariales",
           "status": "Apto",
-          "clicks": 32,
-          "impressions": 314,
-          "cost": 25.36,
+          "clicks": 34,
+          "impressions": 322,
+          "cost": 26.7,
           "conversions": 16.5
         },
         {
@@ -1105,10 +1105,10 @@
           "campaign": "CE | Search | Canastas Navideñas | Lima",
           "adGroup": "AG1 | Canastas Navideñas Empresariales",
           "status": "Apto",
-          "clicks": 151,
-          "impressions": 2399,
-          "cost": 101.49,
-          "conversions": 52
+          "clicks": 152,
+          "impressions": 2403,
+          "cost": 102.09,
+          "conversions": 53
         },
         {
           "state": "En pausa",
@@ -1143,9 +1143,9 @@
           "campaign": "CE | Search | Canastas Navideñas | Lima",
           "adGroup": "AG1 | Canastas Navideñas Empresariales",
           "status": "Apto",
-          "clicks": 30,
-          "impressions": 234,
-          "cost": 18.06,
+          "clicks": 31,
+          "impressions": 235,
+          "cost": 18.88,
           "conversions": 11
         },
         {
@@ -1231,9 +1231,9 @@
           "campaign": "CE | Search | Canastas Navideñas | Lima",
           "adGroup": "AG1 | Canastas Navideñas Empresariales",
           "status": "Apto",
-          "clicks": 73,
-          "impressions": 833,
-          "cost": 56.12,
+          "clicks": 75,
+          "impressions": 854,
+          "cost": 57.61,
           "conversions": 30
         },
         {
@@ -1254,17 +1254,17 @@
   "drive": {
     "folderId": "1Fc1ahioYK0F41NjJ9hWn-RSANUNbNKM3",
     "discovery": "apps script",
-    "lastSync": "2026-11-29T18:32:11Z",
+    "lastSync": "2026-11-29T23:28:30Z",
     "files": [
       {
         "id": "1igjx9D7i9WkStfBqCT-DF0q9L1jkoNuIRQOPqSWR-O0",
         "name": "Hers KW noviembre 2026",
-        "modifiedTime": "2026-11-29T18:09:08.682Z"
+        "modifiedTime": "2026-11-29T23:09:11.799Z"
       },
       {
         "id": "1x9GC1hAgWypbw0cqg6Sk41RHlWZMtuEL9ef1O5x5FHM",
         "name": "Hers KW octubre 2026",
-        "modifiedTime": "2026-11-29T18:08:25.005Z"
+        "modifiedTime": "2026-11-29T23:08:28.218Z"
       },
       {
         "id": "1L6w3A3DnoVmoL9WwKji52gvg0CkqVBde5zqLYfUHMLw",

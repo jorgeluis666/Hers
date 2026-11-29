@@ -91,31 +91,31 @@
         {
           "campaign": "CE | Search | Canastas Navideñas | Lima",
           "type": "Búsqueda",
-          "cost": 785.76,
-          "impressions": 12233,
-          "ctr": 0.0978,
-          "clicks": 1196,
-          "costPerConversion": 1.84,
-          "conversions": 427,
+          "cost": 792.84,
+          "impressions": 12283,
+          "ctr": 0.09820000000000001,
+          "clicks": 1206,
+          "costPerConversion": 1.85,
+          "conversions": 428,
           "status": "Habilitada",
           "dailyBudget": 25.5,
-          "costDelta": -0.01891598306925868,
-          "ctrDelta": -0.1503040834057341,
-          "clicksDelta": 0.09124087591240881,
-          "conversionsDelta": 0.062268328482224966,
-          "costPerConversionDelta": -0.07537688442211055,
-          "impressionsDelta": 0.2843044619422572
+          "costDelta": -0.010076038506199092,
+          "ctrDelta": -0.1468288444830581,
+          "clicksDelta": 0.10036496350364965,
+          "conversionsDelta": 0.06475607632410374,
+          "costPerConversionDelta": -0.07035175879396982,
+          "impressionsDelta": 0.28955380577427814
         }
       ],
       "sourceFile": "Hers noviembre 2026",
       "driveFileId": "1mR6RV2WsXxaf4am9WCBvwlB0qGEJo2Mz89HmJSIxr-s",
       "totals": {
-        "cost": 785.76,
-        "impressions": 12233,
-        "clicks": 1196,
-        "conversions": 427,
-        "ctr": 0.09776833156216791,
-        "costPerConversion": 1.84
+        "cost": 792.84,
+        "impressions": 12283,
+        "clicks": 1206,
+        "conversions": 428,
+        "ctr": 0.09818448261825287,
+        "costPerConversion": 1.85
       },
       "period": {
         "start": "2026-11-01",
@@ -131,36 +131,36 @@
     {
       "campaign": "CE | Search | Canastas Navideñas | Lima",
       "type": "Búsqueda",
-      "cost": 785.76,
-      "impressions": 12233,
-      "ctr": 0.0978,
-      "clicks": 1196,
-      "costPerConversion": 1.84,
-      "conversions": 427,
+      "cost": 792.84,
+      "impressions": 12283,
+      "ctr": 0.09820000000000001,
+      "clicks": 1206,
+      "costPerConversion": 1.85,
+      "conversions": 428,
       "status": "Habilitada",
       "dailyBudget": 25.5,
-      "costDelta": -0.01891598306925868,
-      "ctrDelta": -0.1503040834057341,
-      "clicksDelta": 0.09124087591240881,
-      "conversionsDelta": 0.062268328482224966,
-      "costPerConversionDelta": -0.07537688442211055,
-      "impressionsDelta": 0.2843044619422572
+      "costDelta": -0.010076038506199092,
+      "ctrDelta": -0.1468288444830581,
+      "clicksDelta": 0.10036496350364965,
+      "conversionsDelta": 0.06475607632410374,
+      "costPerConversionDelta": -0.07035175879396982,
+      "impressionsDelta": 0.28955380577427814
     }
   ],
   "drive": {
     "folderId": "1sNZ2FuYWntAn9ARHiY-TLxcE9SqMJbLR",
     "discovery": "apps script",
-    "lastSync": "2026-11-29T18:32:07Z",
+    "lastSync": "2026-11-29T23:28:25Z",
     "files": [
       {
         "id": "1mR6RV2WsXxaf4am9WCBvwlB0qGEJo2Mz89HmJSIxr-s",
         "name": "Hers noviembre 2026",
-        "modifiedTime": "2026-11-29T18:07:25.462Z"
+        "modifiedTime": "2026-11-29T23:07:11.809Z"
       },
       {
         "id": "1EyEd6CUSbw7XNDcq4gNk_lNXlkgoiuoyk__KjMyKuPg",
         "name": "Hers octubre 2026",
-        "modifiedTime": "2026-11-29T18:06:41.370Z"
+        "modifiedTime": "2026-11-29T23:06:28.723Z"
       },
       {
         "id": "1TV1uqJomZbE4GrQkdOXsXPgN78dHbY7PNSnEIZGjcmY",
