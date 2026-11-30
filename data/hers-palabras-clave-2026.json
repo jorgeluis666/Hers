@@ -846,7 +846,7 @@
       "driveFileId": "1igjx9D7i9WkStfBqCT-DF0q9L1jkoNuIRQOPqSWR-O0",
       "period": {
         "start": "2026-11-01",
-        "end": "2026-11-29"
+        "end": "2026-11-30"
       },
       "keywords": [
         {
@@ -1031,10 +1031,10 @@
           "campaign": "CE | Search | Canastas Navideñas | Lima",
           "adGroup": "AG1 | Canastas Navideñas Empresariales",
           "status": "Apto",
-          "clicks": 868,
-          "impressions": 8083,
-          "cost": 557.25,
-          "conversions": 307.5
+          "clicks": 871,
+          "impressions": 8095,
+          "cost": 558.95,
+          "conversions": 308.5
         },
         {
           "state": "Habilitado",
@@ -1105,9 +1105,9 @@
           "campaign": "CE | Search | Canastas Navideñas | Lima",
           "adGroup": "AG1 | Canastas Navideñas Empresariales",
           "status": "Apto",
-          "clicks": 152,
-          "impressions": 2403,
-          "cost": 102.09,
+          "clicks": 153,
+          "impressions": 2407,
+          "cost": 102.91,
           "conversions": 53
         },
         {
@@ -1219,9 +1219,9 @@
           "campaign": "CE | Search | Canastas Navideñas | Lima",
           "adGroup": "AG1 | Canastas Navideñas Empresariales",
           "status": "Apto",
-          "clicks": 5,
-          "impressions": 69,
-          "cost": 2.2,
+          "clicks": 6,
+          "impressions": 70,
+          "cost": 2.86,
           "conversions": 2
         },
         {
@@ -1232,7 +1232,7 @@
           "adGroup": "AG1 | Canastas Navideñas Empresariales",
           "status": "Apto",
           "clicks": 75,
-          "impressions": 854,
+          "impressions": 856,
           "cost": 57.61,
           "conversions": 30
         },
@@ -1254,17 +1254,17 @@
   "drive": {
     "folderId": "1Fc1ahioYK0F41NjJ9hWn-RSANUNbNKM3",
     "discovery": "apps script",
-    "lastSync": "2026-11-29T23:28:30Z",
+    "lastSync": "2026-11-30T11:24:39Z",
     "files": [
       {
         "id": "1igjx9D7i9WkStfBqCT-DF0q9L1jkoNuIRQOPqSWR-O0",
         "name": "Hers KW noviembre 2026",
-        "modifiedTime": "2026-11-29T23:09:11.799Z"
+        "modifiedTime": "2026-11-30T11:08:41.202Z"
       },
       {
         "id": "1x9GC1hAgWypbw0cqg6Sk41RHlWZMtuEL9ef1O5x5FHM",
         "name": "Hers KW octubre 2026",
-        "modifiedTime": "2026-11-29T23:08:28.218Z"
+        "modifiedTime": "2026-11-30T11:07:57.911Z"
       },
       {
         "id": "1L6w3A3DnoVmoL9WwKji52gvg0CkqVBde5zqLYfUHMLw",
