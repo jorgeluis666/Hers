@@ -856,9 +856,9 @@
           "campaign": "CE | Search | Canastas Navideñas | Lima",
           "adGroup": "AG2 | Vales de Pavo",
           "status": "Apto",
-          "clicks": 19,
-          "impressions": 139,
-          "cost": 14.15,
+          "clicks": 20,
+          "impressions": 141,
+          "cost": 14.6,
           "conversions": 5
         },
         {
@@ -1031,10 +1031,10 @@
           "campaign": "CE | Search | Canastas Navideñas | Lima",
           "adGroup": "AG1 | Canastas Navideñas Empresariales",
           "status": "Apto",
-          "clicks": 871,
-          "impressions": 8095,
-          "cost": 558.95,
-          "conversions": 308.5
+          "clicks": 874,
+          "impressions": 8141,
+          "cost": 561.41,
+          "conversions": 309.5
         },
         {
           "state": "Habilitado",
@@ -1056,7 +1056,7 @@
           "adGroup": "AG1 | Canastas Navideñas Empresariales",
           "status": "Apto",
           "clicks": 34,
-          "impressions": 322,
+          "impressions": 333,
           "cost": 26.7,
           "conversions": 16.5
         },
@@ -1106,7 +1106,7 @@
           "adGroup": "AG1 | Canastas Navideñas Empresariales",
           "status": "Apto",
           "clicks": 153,
-          "impressions": 2407,
+          "impressions": 2409,
           "cost": 102.91,
           "conversions": 53
         },
@@ -1144,7 +1144,7 @@
           "adGroup": "AG1 | Canastas Navideñas Empresariales",
           "status": "Apto",
           "clicks": 31,
-          "impressions": 235,
+          "impressions": 237,
           "cost": 18.88,
           "conversions": 11
         },
@@ -1220,7 +1220,7 @@
           "adGroup": "AG1 | Canastas Navideñas Empresariales",
           "status": "Apto",
           "clicks": 6,
-          "impressions": 70,
+          "impressions": 71,
           "cost": 2.86,
           "conversions": 2
         },
@@ -1231,10 +1231,10 @@
           "campaign": "CE | Search | Canastas Navideñas | Lima",
           "adGroup": "AG1 | Canastas Navideñas Empresariales",
           "status": "Apto",
-          "clicks": 75,
-          "impressions": 856,
-          "cost": 57.61,
-          "conversions": 30
+          "clicks": 76,
+          "impressions": 874,
+          "cost": 58.43,
+          "conversions": 31
         },
         {
           "state": "Habilitado",
@@ -1254,17 +1254,17 @@
   "drive": {
     "folderId": "1Fc1ahioYK0F41NjJ9hWn-RSANUNbNKM3",
     "discovery": "apps script",
-    "lastSync": "2026-11-30T11:24:39Z",
+    "lastSync": "2026-11-30T18:32:18Z",
     "files": [
       {
         "id": "1igjx9D7i9WkStfBqCT-DF0q9L1jkoNuIRQOPqSWR-O0",
         "name": "Hers KW noviembre 2026",
-        "modifiedTime": "2026-11-30T11:08:41.202Z"
+        "modifiedTime": "2026-11-30T18:08:58.398Z"
       },
       {
         "id": "1x9GC1hAgWypbw0cqg6Sk41RHlWZMtuEL9ef1O5x5FHM",
         "name": "Hers KW octubre 2026",
-        "modifiedTime": "2026-11-30T11:07:57.911Z"
+        "modifiedTime": "2026-11-30T18:08:14.531Z"
       },
       {
         "id": "1L6w3A3DnoVmoL9WwKji52gvg0CkqVBde5zqLYfUHMLw",
