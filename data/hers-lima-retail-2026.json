@@ -97,7 +97,7 @@
           "clicks": 1227,
           "costPerConversion": 1.84,
           "conversions": 438,
-          "status": "Habilitada",
+          "status": "En pausa",
           "dailyBudget": 25.5,
           "costDelta": 0.007978424542083307,
           "ctrDelta": -0.14769765421372705,
@@ -120,8 +120,7 @@
       "period": {
         "start": "2026-11-01",
         "end": "2026-11-30"
-      },
-      "dailyBudget": 25.5
+      }
     },
     {
       "id": "2026-12",
@@ -134,15 +133,15 @@
           "impressions": 357,
           "ctr": 0.084,
           "clicks": 30,
-          "costPerConversion": 3.39,
-          "conversions": 7,
-          "status": "Habilitada",
+          "costPerConversion": 2.97,
+          "conversions": 8,
+          "status": "En pausa",
           "dailyBudget": 25.5,
           "costDelta": -0.9705685618729097,
           "ctrDelta": -0.1437308868501529,
           "clicksDelta": -0.9755501222493888,
-          "conversionsDelta": -0.9840182648401826,
-          "costPerConversionDelta": 0.8423913043478262,
+          "conversionsDelta": -0.9817351598173516,
+          "costPerConversionDelta": 0.6141304347826086,
           "impressionsDelta": -0.9714651107025817
         }
       ],
@@ -152,15 +151,14 @@
         "cost": 23.76,
         "impressions": 357,
         "clicks": 30,
-        "conversions": 7,
+        "conversions": 8,
         "ctr": 0.08403361344537816,
-        "costPerConversion": 3.39
+        "costPerConversion": 2.97
       },
       "period": {
         "start": "2026-12-01",
-        "end": "2026-12-01"
-      },
-      "dailyBudget": 25.5
+        "end": "2026-12-02"
+      }
     }
   ],
   "month": "2026-12",
@@ -174,32 +172,32 @@
       "impressions": 357,
       "ctr": 0.084,
       "clicks": 30,
-      "costPerConversion": 3.39,
-      "conversions": 7,
-      "status": "Habilitada",
+      "costPerConversion": 2.97,
+      "conversions": 8,
+      "status": "En pausa",
       "dailyBudget": 25.5,
       "costDelta": -0.9705685618729097,
       "ctrDelta": -0.1437308868501529,
       "clicksDelta": -0.9755501222493888,
-      "conversionsDelta": -0.9840182648401826,
-      "costPerConversionDelta": 0.8423913043478262,
+      "conversionsDelta": -0.9817351598173516,
+      "costPerConversionDelta": 0.6141304347826086,
       "impressionsDelta": -0.9714651107025817
     }
   ],
   "drive": {
     "folderId": "1sNZ2FuYWntAn9ARHiY-TLxcE9SqMJbLR",
     "discovery": "apps script",
-    "lastSync": "2026-12-01T23:28:27Z",
+    "lastSync": "2026-12-02T11:24:28Z",
     "files": [
       {
         "id": "1SjN4YgUXGDCbHNduXrjJCpIJTiqfu9EoqN--d7YsMGo",
         "name": "Hers diciembre 2026",
-        "modifiedTime": "2026-12-01T23:07:47.682Z"
+        "modifiedTime": "2026-12-02T11:07:18.207Z"
       },
       {
         "id": "1mR6RV2WsXxaf4am9WCBvwlB0qGEJo2Mz89HmJSIxr-s",
         "name": "Hers noviembre 2026",
-        "modifiedTime": "2026-12-01T23:07:04.308Z"
+        "modifiedTime": "2026-12-02T11:06:16.569Z"
       },
       {
         "id": "1EyEd6CUSbw7XNDcq4gNk_lNXlkgoiuoyk__KjMyKuPg",
