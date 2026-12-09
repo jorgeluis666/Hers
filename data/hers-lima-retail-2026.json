@@ -96,13 +96,13 @@
           "ctr": 0.0981,
           "clicks": 1227,
           "costPerConversion": 1.84,
-          "conversions": 438,
+          "conversions": 439,
           "status": "En pausa",
           "dailyBudget": 25.5,
           "costDelta": 0.007978424542083307,
           "ctrDelta": -0.14769765421372705,
           "clicksDelta": 0.11952554744525545,
-          "conversionsDelta": 0.08963355474289125,
+          "conversionsDelta": 0.09212130258477003,
           "costPerConversionDelta": -0.07537688442211055,
           "impressionsDelta": 0.3134908136482939
         }
@@ -113,7 +113,7 @@
         "cost": 807.3,
         "impressions": 12511,
         "clicks": 1227,
-        "conversions": 438,
+        "conversions": 439,
         "ctr": 0.09807369514826952,
         "costPerConversion": 1.84
       },
@@ -140,7 +140,7 @@
           "costDelta": -0.9705685618729097,
           "ctrDelta": -0.1437308868501529,
           "clicksDelta": -0.9755501222493888,
-          "conversionsDelta": -0.9817351598173516,
+          "conversionsDelta": -0.9817767653758542,
           "costPerConversionDelta": 0.6141304347826086,
           "impressionsDelta": -0.9714651107025817
         }
@@ -179,7 +179,7 @@
       "costDelta": -0.9705685618729097,
       "ctrDelta": -0.1437308868501529,
       "clicksDelta": -0.9755501222493888,
-      "conversionsDelta": -0.9817351598173516,
+      "conversionsDelta": -0.9817767653758542,
       "costPerConversionDelta": 0.6141304347826086,
       "impressionsDelta": -0.9714651107025817
     }
@@ -187,17 +187,17 @@
   "drive": {
     "folderId": "1sNZ2FuYWntAn9ARHiY-TLxcE9SqMJbLR",
     "discovery": "apps script",
-    "lastSync": "2026-12-09T11:24:28Z",
+    "lastSync": "2026-12-09T18:32:14Z",
     "files": [
       {
         "id": "1SjN4YgUXGDCbHNduXrjJCpIJTiqfu9EoqN--d7YsMGo",
         "name": "Hers diciembre 2026",
-        "modifiedTime": "2026-12-09T11:08:32.062Z"
+        "modifiedTime": "2026-12-09T18:08:18.982Z"
       },
       {
         "id": "1mR6RV2WsXxaf4am9WCBvwlB0qGEJo2Mz89HmJSIxr-s",
         "name": "Hers noviembre 2026",
-        "modifiedTime": "2026-12-09T11:07:48.601Z"
+        "modifiedTime": "2026-12-09T18:07:35.474Z"
       },
       {
         "id": "1EyEd6CUSbw7XNDcq4gNk_lNXlkgoiuoyk__KjMyKuPg",
