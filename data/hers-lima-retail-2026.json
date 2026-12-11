@@ -157,7 +157,7 @@
       },
       "period": {
         "start": "2026-12-01",
-        "end": "2026-12-10"
+        "end": "2026-12-11"
       }
     }
   ],
@@ -187,17 +187,17 @@
   "drive": {
     "folderId": "1sNZ2FuYWntAn9ARHiY-TLxcE9SqMJbLR",
     "discovery": "apps script",
-    "lastSync": "2026-12-10T23:28:27Z",
+    "lastSync": "2026-12-11T11:24:27Z",
     "files": [
       {
         "id": "1SjN4YgUXGDCbHNduXrjJCpIJTiqfu9EoqN--d7YsMGo",
         "name": "Hers diciembre 2026",
-        "modifiedTime": "2026-12-10T23:07:14.324Z"
+        "modifiedTime": "2026-12-11T11:07:10.259Z"
       },
       {
         "id": "1mR6RV2WsXxaf4am9WCBvwlB0qGEJo2Mz89HmJSIxr-s",
         "name": "Hers noviembre 2026",
-        "modifiedTime": "2026-12-10T23:06:38.508Z"
+        "modifiedTime": "2026-12-11T11:06:26.836Z"
       },
       {
         "id": "1EyEd6CUSbw7XNDcq4gNk_lNXlkgoiuoyk__KjMyKuPg",
