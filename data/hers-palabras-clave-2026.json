@@ -908,7 +908,7 @@
           "campaign": "CE | Search | Canastas Navideñas | Lima",
           "adGroup": "AG2 | Vales de Pavo",
           "status": "En pausa",
-          "reasons": "CAMPAIGN_PAUSED, AD_GROUP_CRITERION_PAUSED, AD_GROUP_CRITERION_RARELY_SERVED",
+          "reasons": "CAMPAIGN_PAUSED, AD_GROUP_CRITERION_PAUSED",
           "clicks": 0,
           "impressions": 0,
           "cost": 0,
@@ -999,7 +999,7 @@
           "campaign": "CE | Search | Canastas Navideñas | Lima",
           "adGroup": "AG2 | Vales de Pavo",
           "status": "En pausa",
-          "reasons": "CAMPAIGN_PAUSED, AD_GROUP_CRITERION_PAUSED",
+          "reasons": "CAMPAIGN_PAUSED, AD_GROUP_CRITERION_PAUSED, AD_GROUP_CRITERION_RARELY_SERVED",
           "clicks": 0,
           "impressions": 0,
           "cost": 0,
@@ -1274,7 +1274,7 @@
       "driveFileId": "1XDHdgXiH1FGu9b_Vq4gNPwpt_-PpuD62polAMOHhQsk",
       "period": {
         "start": "2026-12-01",
-        "end": "2026-12-20"
+        "end": "2026-12-21"
       },
       "keywords": [
         {
@@ -1323,7 +1323,7 @@
           "campaign": "CE | Search | Canastas Navideñas | Lima",
           "adGroup": "AG2 | Vales de Pavo",
           "status": "En pausa",
-          "reasons": "CAMPAIGN_PAUSED, AD_GROUP_CRITERION_PAUSED, AD_GROUP_CRITERION_RARELY_SERVED",
+          "reasons": "CAMPAIGN_PAUSED, AD_GROUP_CRITERION_PAUSED",
           "clicks": 0,
           "impressions": 0,
           "cost": 0,
@@ -1388,7 +1388,7 @@
           "campaign": "CE | Search | Canastas Navideñas | Lima",
           "adGroup": "AG2 | Vales de Pavo",
           "status": "En pausa",
-          "reasons": "CAMPAIGN_PAUSED, AD_GROUP_CRITERION_PAUSED",
+          "reasons": "CAMPAIGN_PAUSED, AD_GROUP_CRITERION_PAUSED, AD_GROUP_CRITERION_RARELY_SERVED",
           "clicks": 0,
           "impressions": 0,
           "cost": 0,
@@ -1621,17 +1621,17 @@
   "drive": {
     "folderId": "1Fc1ahioYK0F41NjJ9hWn-RSANUNbNKM3",
     "discovery": "apps script",
-    "lastSync": "2026-12-20T23:28:36Z",
+    "lastSync": "2026-12-21T18:32:37Z",
     "files": [
       {
         "id": "1XDHdgXiH1FGu9b_Vq4gNPwpt_-PpuD62polAMOHhQsk",
         "name": "Hers KW diciembre 2026",
-        "modifiedTime": "2026-12-20T23:09:23.306Z"
+        "modifiedTime": "2026-12-21T18:08:50.371Z"
       },
       {
         "id": "1igjx9D7i9WkStfBqCT-DF0q9L1jkoNuIRQOPqSWR-O0",
         "name": "Hers KW noviembre 2026",
-        "modifiedTime": "2026-12-20T23:08:39.713Z"
+        "modifiedTime": "2026-12-21T18:08:06.825Z"
       },
       {
         "id": "1x9GC1hAgWypbw0cqg6Sk41RHlWZMtuEL9ef1O5x5FHM",
