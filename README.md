@@ -8,7 +8,7 @@ activa desde el 7 de setiembre de 2026).
 Es una copia adaptada del tablero de SUMI (`jorgeluis666/SUMI`), que a su vez sale del de Aquarius, con los mismos
 modulos: Gasto Publicitario, Proyecciones, Palabras Clave y Usuarios y Claves.
 
-Version actual: `v1.5.1`.
+Version actual: `v1.7.1`.
 
 ## Acceso
 
@@ -22,6 +22,8 @@ Version actual: `v1.5.1`.
 `vMAJOR.MINOR.PATCH`: `MAJOR` para cambios incompatibles, `MINOR` para modulos o funciones nuevas y `PATCH`
 para correcciones. La version va en `package.json`, en los `?v=` de `index.html` y en la etiqueta de la barra
 lateral.
+`v1.7.1` conecta el tablero al nucleo compartido, con sus modulos apagados (ver "Nucleo compartido"): no cambia
+nada de lo que se ve.
 `v1.6.0` cierra las carpetas de Drive: el barrido diario las lee por el Apps Script de Hers con una clave
 privada (ver "Carpetas privadas") y el boton Actualizar de Palabras Clave pide ese mismo barrido.
 `v1.5.1` alinea el formato con Royal Baby: `S/. ` en los montos, `—` para el dato vacio, Septiembre/Sep, tildes,
@@ -291,6 +293,22 @@ las plataformas no ven.
 secret y dentro del HTML cifrado con `HERS_PAGE_PASSWORD`. Para cambiarlo: ejecutar otra vez `crearToken` y
 actualizar `HERS_CRM_TOKEN`. Si se edita el script, hay que publicar una version nueva de la implementacion
 (Implementar > Gestionar implementaciones) para que la URL use el codigo nuevo.
+
+## Nucleo compartido
+
+El tablero esta conectado a [`tablero-nucleo`](https://github.com/jorgeluis666/tablero-nucleo), el codigo que comparten
+los tableros de la agencia: una mejora se hace alli una vez y llega a este tablero en su siguiente publicacion (todos
+los dias alrededor de las 07:20 de Lima, o al publicar a mano).
+
+`tablero.config.json` elige los modulos. Hoy los dos estan apagados, asi que no aparecen en la barra lateral:
+
+- `ga4`: trafico del sitio web. Para prenderlo, crear los secrets `GA4_PROPERTY_ID` (el numero de la propiedad, no el
+  `G-XXXX`) y `GA4_CREDENTIALS` (el JSON de la cuenta de servicio, con rol Lector en la propiedad de Hers) y poner
+  `"activo": true`. Los pasos estan en el README del nucleo.
+- `utm`: Enlaces UTM, el armador de direcciones etiquetadas. No necesita datos: basta con `"activo": true`.
+
+Un modulo nuevo del nucleo puede llegar prendido; para no mostrarlo se agrega aqui con `"activo": false`. `nucleo/` y
+`*.local.json` estan en `.gitignore`: el nucleo se descarga al publicar y los datos solo viajan dentro del HTML cifrado.
 
 ## Fuente de datos
 
