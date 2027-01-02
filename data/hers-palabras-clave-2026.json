@@ -1624,7 +1624,7 @@
       "driveFileId": "1JWXykJLdIKHdIu6Hkl-RjJv_VfDfSjY7TH2ARwWLi58",
       "period": {
         "start": "2027-01-01",
-        "end": "2027-01-01"
+        "end": "2027-01-02"
       },
       "keywords": [
         {
@@ -1971,17 +1971,17 @@
   "drive": {
     "folderId": "1Fc1ahioYK0F41NjJ9hWn-RSANUNbNKM3",
     "discovery": "apps script",
-    "lastSync": "2027-01-01T23:28:51Z",
+    "lastSync": "2027-01-02T11:24:33Z",
     "files": [
       {
         "id": "1XDHdgXiH1FGu9b_Vq4gNPwpt_-PpuD62polAMOHhQsk",
         "name": "Hers KW diciembre 2026",
-        "modifiedTime": "2027-01-01T23:08:28.105Z"
+        "modifiedTime": "2027-01-02T11:07:01.240Z"
       },
       {
         "id": "1JWXykJLdIKHdIu6Hkl-RjJv_VfDfSjY7TH2ARwWLi58",
         "name": "Hers KW enero 2027",
-        "modifiedTime": "2027-01-01T23:09:11.560Z"
+        "modifiedTime": "2027-01-02T11:07:44.547Z"
       },
       {
         "id": "1igjx9D7i9WkStfBqCT-DF0q9L1jkoNuIRQOPqSWR-O0",
